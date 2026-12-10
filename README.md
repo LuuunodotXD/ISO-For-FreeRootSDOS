@@ -9,8 +9,9 @@ Builds a bootable FreeRootSDOS ISO using isolinux 4.07 + memdisk. memdisk loads 
 - The FreeRootSDOS loader detects memdisk by itself (`$INT13SF` / `MEMDISK ` signature on the INT 13h handler). No build flag is needed: the same image boots from floppy, hard disk and CD.
 - Under memdisk the boot floppy is **not** treated as the system disk (the image lives in RAM and the FDC can't see it):
   - **A:** and **B:** are free for real floppies (FAT12), if the BIOS reports the drives.
-  - **C:** becomes just another letter for the heap drive **H:** (same filesystem).
-  - Nothing persists across reboots.
+  - **C:** becomes just another letter for the heap drive **H:** (same filesystem)
+  - It is possible to place files inside the image and create an ISO from it; this way, you can access and modify the files from within the live system
+  - Nothing persists across reboots, including modified files.
 
 ## Layout
 
