@@ -112,3 +112,6 @@ Use `-n` with `mkiso.sh` if you don't want to install `isohybrid`.
 - In CD mode the 1.44 MB image carries 2000 unused FS sectors; for a smaller ISO, reduce `FS_SECS` in the FreeRootSDOS `build.sh`.
 
 Thanks to H. Peter Anvin, the creator of SYSLINUX, ISOLINUX and MEMDISK.
+
+- The Official Project is under the GPL-v2 License
+- You can download all sources and binaries from [kernel.org mirror](https://mirrors.edge.kernel.org/pub/linux/utils/boot/syslinux/).
